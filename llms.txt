@@ -1,0 +1,8 @@
+# New York Patient Guide
+
+> Independent educational information about eligibility and certification for New York's medical cannabis program.
+
+The article explains the clinical evaluation, eligibility, identification requirements, automatic registration, renewal, potential costs, and safety considerations. It is not medical or legal advice.
+
+## Guide
+- [How to Qualify for Medical Cannabis Certification](https://medical-marijuanas-card-ny.streamlit.app/): A patient-friendly overview of New York certification.

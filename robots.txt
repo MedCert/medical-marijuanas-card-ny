@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://medical-marijuanas-card-ny.streamlit.app/app/static/sitemap.xml
